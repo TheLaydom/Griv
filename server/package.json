@@ -1,0 +1,5 @@
+{
+  "name": "grivei-api",
+  "private": true,
+  "engines": { "node": ">=20" }
+}

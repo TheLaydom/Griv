@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="ro">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Grivei · Test pe 100 de mesaje</title>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500&family=Public+Sans:wght@400;600;700&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#FAF7F5;--ink:#120D10;--ink2:#463B40;--muted:#7A6D72;--line:#EAE0DC;--fill:#F4EEEB;--brand:#E11D48;--red:#C81E3A;--red-bg:#FDEEF0;--amber:#A75A00;--amber-bg:#FFF4E5;--green:#15803D;--green-bg:#EAF6EE}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font-family:"Public Sans",-apple-system,"Segoe UI",Arial,sans-serif;font-size:16px;line-height:1.5}
+.wrap{max-width:1100px;margin:0 auto;padding:36px 24px 60px}
+h1{font-family:Fraunces,Georgia,serif;font-weight:500;font-size:38px;margin:0 0 6px;letter-spacing:-.015em}
+.sub{color:var(--ink2);margin:0 0 24px;max-width:760px}
+button{border:0;border-radius:12px;padding:13px 20px;font:inherit;font-weight:600;cursor:pointer;background:var(--brand);color:#fff}
+button.sec{background:var(--fill);color:var(--ink)}button:disabled{opacity:.5}
+.kpis{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;margin:24px 0}
+.k{background:#fff;border:1px solid var(--line);border-radius:18px;padding:18px}
+.k b{display:block;font-family:Fraunces,Georgia,serif;font-weight:500;font-size:36px;line-height:1.1}
+.k span{color:var(--muted);font-size:14px}
+.bar{height:8px;background:var(--fill);border-radius:9px;overflow:hidden;margin-top:14px}.bar i{display:block;height:100%;width:0;background:var(--ink);transition:width .3s}
+table{width:100%;border-collapse:collapse;background:#fff;border:1px solid var(--line);border-radius:16px;overflow:hidden;font-size:14px}
+th,td{padding:9px 12px;border-bottom:1px solid var(--fill);text-align:left;vertical-align:top}th{background:var(--fill);font-size:12px;letter-spacing:.06em;text-transform:uppercase;color:var(--muted)}
+.v{font-weight:700;white-space:nowrap}.frauda{color:var(--red)}.suspect{color:var(--amber)}.legitim{color:var(--green)}
+tr.bad{background:var(--red-bg)}
+.note{font-size:14px;color:var(--muted);margin-top:18px;max-width:820px}
+.row{display:flex;gap:10px;flex-wrap:wrap;align-items:center}
+@media(max-width:700px){.kpis{grid-template-columns:1fr 1fr}}
+</style>
+</head>
+<body>
+<div class="wrap">
+<h1>Test pe 100 de mesaje</h1>
+<p class="sub">50 de înșelătorii după tiparele din alertele DNSC (colet, cont blocat, „nepotul a avut un accident”, ANAF, investiții) și 50 de mesaje reale, inclusiv cele care seamănă cu o înșelătorie: SMS-uri de la bancă, coduri de autentificare, curieri cu link oficial. Fiecare mesaj trece prin același server ca aplicația, în direct.</p>
+<div class="row"><button id="go">Pornește testul</button><button class="sec" id="csv" disabled>Descarcă rezultatele (CSV)</button><span id="st" style="color:var(--muted)"></span></div>
+<div class="bar"><i id="pb"></i></div>
+<div class="kpis">
+<div class="k"><b id="k1">–</b><span>Înșelătorii ratate<br>(marcate „pare în regulă”)</span></div>
+<div class="k"><b id="k2">–</b><span>Mesaje reale marcate fraudă</span></div>
+<div class="k"><b id="k3">–</b><span>Mesaje reale marcate „fiți atenți”</span></div>
+<div class="k"><b id="k4">–</b><span>Răspunsuri corecte<br>(fraudă sau atenție pentru înșelătorii, în regulă pentru cele reale)</span></div>
+</div>
+<table><thead><tr><th>#</th><th>Așteptat</th><th>Grivei</th><th>Mesaj</th><th>Explicație</th></tr></thead><tbody id="tb"></tbody></table>
+<p class="note">Cum calculăm: o înșelătorie este „ratată” doar dacă Grivei spune „pare în regulă”. Dacă spune „fiți atenți”, persoana tot este avertizată, așa că nu o numărăm ca ratată. Un mesaj real este „marcat fraudă” dacă Grivei spune „este o înșelătorie”; separat arătăm câte mesaje reale au primit „fiți atenți”. Mesajele au fost scrise de echipă după tiparele publice DNSC; numerele de telefon, cardurile și IBAN-urile sunt inventate. Răspunsurile sunt generate de AI și pot greși.</p>
+</div>
+<script>
+const $=s=>document.querySelector(s);const esc=s=>String(s??"").replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
+const L={frauda:"Înșelătorie",suspect:"Fiți atenți",legitim:"Pare în regulă"};let rows=[];
+async function one(t){for(let a=0;a<3;a++){try{const r=await fetch("/api/check",{method:"POST",headers:{"Content-Type":"application/json"},body:JSON.stringify({text:t.text})});const j=await r.json();if(r.ok)return j;await new Promise(z=>setTimeout(z,1500))}catch(e){}}return{verdict:"eroare",explicatie:""}}
+function score(){const F=rows.filter(r=>r.exp==="frauda"),Lg=rows.filter(r=>r.exp==="legitim");
+$("#k1").textContent=`${F.filter(r=>r.got==="legitim").length} / ${F.length}`;
+$("#k2").textContent=`${Lg.filter(r=>r.got==="frauda").length} / ${Lg.length}`;
+$("#k3").textContent=`${Lg.filter(r=>r.got==="suspect").length} / ${Lg.length}`;
+$("#k4").textContent=`${rows.filter(r=>r.exp==="frauda"?["frauda","suspect"].includes(r.got):r.got==="legitim").length} / ${rows.length}`}
+function draw(){$("#tb").innerHTML=rows.map(r=>{const bad=r.exp==="frauda"?r.got==="legitim":r.got!=="legitim";return`<tr class="${bad?"bad":""}"><td>${r.id}</td><td class="v ${r.exp}">${L[r.exp]}</td><td class="v ${r.got}">${L[r.got]||r.got}</td><td>${esc(r.text)}</td><td>${esc(r.explicatie)}</td></tr>`}).join("")}
+$("#go").onclick=async()=>{$("#go").disabled=true;rows=[];const data=await fetch("test-100.json").then(r=>r.json());let i=0,done=0;const t0=Date.now();
+async function worker(){while(i<data.length){const t=data[i++];const r=await one(t);rows.push({...t,got:r.verdict,explicatie:r.explicatie||""});done++;$("#pb").style.width=done+"%";$("#st").textContent=`${done} / ${data.length}`;rows.sort((a,b)=>a.id.localeCompare(b.id));score();draw()}}
+await Promise.all([worker(),worker(),worker(),worker()]);$("#st").textContent=`Gata în ${Math.round((Date.now()-t0)/1000)} secunde`;$("#go").disabled=false;$("#csv").disabled=false;window.__rows=rows};
+$("#csv").onclick=()=>{const c=["id,asteptat,grivei,mesaj,explicatie",...rows.map(r=>[r.id,r.exp,r.got,r.text,r.explicatie].map(x=>'"'+String(x).replace(/"/g,'""')+'"').join(","))].join("\n");const a=document.createElement("a");a.href=URL.createObjectURL(new Blob(["﻿"+c],{type:"text/csv"}));a.download="grivei-test-100.csv";a.click()};
+</script>
+</body>
+</html>

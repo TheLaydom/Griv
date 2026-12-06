@@ -1,0 +1,502 @@
+[
+ {
+  "id": "F01",
+  "exp": "frauda",
+  "text": "Posta Romana: Coletul dvs. nu a putut fi livrat. Achitati taxa de 2,99 lei pentru relivrare: https://posta-ro-livrare.top/plata"
+ },
+ {
+  "id": "F02",
+  "exp": "frauda",
+  "text": "FAN Courier: Pachetul dumneavoastra este retinut in depozit. Confirmati adresa si plata de 4,50 lei aici: fancourier-ro.info/awb"
+ },
+ {
+  "id": "F03",
+  "exp": "frauda",
+  "text": "Sameday: Coletul tau nu incape in easybox. Plateste 1,99 lei pentru reprogramare: https://sameday-livrare.click/r"
+ },
+ {
+  "id": "F04",
+  "exp": "frauda",
+  "text": "DPD: Livrarea a esuat din cauza adresei incomplete. Actualizati datele in 24h: http://dpd-ro.online/update"
+ },
+ {
+  "id": "F05",
+  "exp": "frauda",
+  "text": "Cargus: Aveti o taxa vamala neplatita de 6,40 lei. Coletul va fi returnat daca nu platiti azi: cargus-vama.xyz"
+ },
+ {
+  "id": "F06",
+  "exp": "frauda",
+  "text": "eMAG: Comanda dvs. a fost oprita. Pentru a primi coletul platiti costul de transport de 3 lei: emag-livrari.shop/pay"
+ },
+ {
+  "id": "F07",
+  "exp": "frauda",
+  "text": "BT Info: Contul dumneavoastra a fost blocat temporar. Pentru deblocare accesati urgent bt-secure-login.xyz"
+ },
+ {
+  "id": "F08",
+  "exp": "frauda",
+  "text": "BCR: Am detectat o tranzactie suspecta de 2.340 lei. Daca nu ati facut-o, anulati aici: bcr-siguranta.com/anulare"
+ },
+ {
+  "id": "F09",
+  "exp": "frauda",
+  "text": "ING: Datele tale de acces au expirat. Reactiveaza Home'Bank in 12 ore: https://ing-homebank-ro.site/login"
+ },
+ {
+  "id": "F10",
+  "exp": "frauda",
+  "text": "Raiffeisen Bank: Cardul dvs. va fi suspendat. Confirmati datele cardului pe raiffeisen-verificare.online"
+ },
+ {
+  "id": "F11",
+  "exp": "frauda",
+  "text": "BRD: Contul tau a fost restrictionat. Introdu codul primit prin SMS pe brd-myb-ro.top pentru a-l debloca."
+ },
+ {
+  "id": "F12",
+  "exp": "frauda",
+  "text": "Revolut: Am blocat un transfer suspect. Muta-ti banii intr-un cont sigur urmand pasii de aici: revolut-help.app/secure"
+ },
+ {
+  "id": "F13",
+  "exp": "frauda",
+  "text": "CEC Bank: Actualizare obligatorie de securitate. Accesati cec-online-ro.info si introduceti PIN-ul cardului."
+ },
+ {
+  "id": "F14",
+  "exp": "frauda",
+  "text": "Mama, mi-am schimbat numarul. Am o problema urgenta, poti sa-mi trimiti 2000 de lei azi? Iti explic diseara, nu spune lui tata."
+ },
+ {
+  "id": "F15",
+  "exp": "frauda",
+  "text": "Buna mamaie, sunt eu, mi s-a stricat telefonul si scriu de pe numarul unui prieten. Imi trebuie 1500 de lei azi, te rog nu spune la nimeni."
+ },
+ {
+  "id": "F16",
+  "exp": "frauda",
+  "text": "Tata, am avut un mic accident cu masina, sunt bine dar trebuie sa platesc paguba pe loc. Trimite 3000 lei pe acest IBAN RO49AAAA1B31007593840000, te sun mai tarziu."
+ },
+ {
+  "id": "F17",
+  "exp": "frauda",
+  "text": "Bunico, sunt Andrei. Am pierdut portofelul in strainatate si nu pot plati hotelul. Imi trimiti 800 euro prin Western Union? Nu suna, nu am semnal bun."
+ },
+ {
+  "id": "F18",
+  "exp": "frauda",
+  "text": "Buna ziua, sunt agentul Popescu de la Politie. Nepotul dvs. a provocat un accident si are nevoie de o cautiune de 10.000 lei ca sa nu intre in arest. Un coleg vine sa ridice banii."
+ },
+ {
+  "id": "F19",
+  "exp": "frauda",
+  "text": "Fiul dumneavoastra este la spital dupa un accident. Medicul are nevoie urgent de 5000 lei pentru operatie. Sunati-ma inapoi doar pe acest numar."
+ },
+ {
+  "id": "F20",
+  "exp": "frauda",
+  "text": "ANAF: Aveti o rambursare de impozit de 846 RON. Introduceti datele cardului la: anaf-rambursare.info"
+ },
+ {
+  "id": "F21",
+  "exp": "frauda",
+  "text": "ANAF: Figurati cu o datorie restanta de 1.230 lei. Evitati executarea silita platind astazi la anaf-plati.online"
+ },
+ {
+  "id": "F22",
+  "exp": "frauda",
+  "text": "Ghiseul.ro: Aveti o amenda neplatita. Achitati in 24h pentru a evita dublarea: ghiseul-amenzi.top"
+ },
+ {
+  "id": "F23",
+  "exp": "frauda",
+  "text": "Politia Romana: Ati fost fotografiat de radar. Plata amenzii de 290 lei cu reducere: politia-amenzi.site"
+ },
+ {
+  "id": "F24",
+  "exp": "frauda",
+  "text": "Ministerul Muncii: Sunteti eligibil pentru un ajutor de 1.500 lei pentru pensionari. Completati formularul cu datele cardului: ajutor-pensionari.online"
+ },
+ {
+  "id": "F25",
+  "exp": "frauda",
+  "text": "Felicitari! Ati castigat un iPhone 16 la tombola Kaufland. Platiti doar transportul de 9,90 lei: kaufland-premii.click"
+ },
+ {
+  "id": "F26",
+  "exp": "frauda",
+  "text": "Lidl Romania iti ofera un voucher de 500 lei. Completeaza chestionarul si introdu cardul pentru validare: lidl-voucher.xyz"
+ },
+ {
+  "id": "F27",
+  "exp": "frauda",
+  "text": "Investitie garantata: depui 1.000 lei si primesti 8.000 lei in 30 de zile cu platforma noastra bitcoin aprobata de BNR. Raspunde DA si te sunam."
+ },
+ {
+  "id": "F28",
+  "exp": "frauda",
+  "text": "Buna ziua, va contactez de la Petrom Invest. Cu doar 250 euro puteti obtine un venit lunar de 3.000 euro. Un consultant va instala AnyDesk ca sa va ajute."
+ },
+ {
+  "id": "F29",
+  "exp": "frauda",
+  "text": "Doamna, ati fost selectata pentru un program de investitii al statului cu profit garantat de 40% pe luna. Pentru inscriere aveti nevoie doar de datele cardului."
+ },
+ {
+  "id": "F30",
+  "exp": "frauda",
+  "text": "Enel: Factura dvs. este neplatita si energia va fi oprita astazi la ora 21:00. Platiti imediat aici: enel-plati.online"
+ },
+ {
+  "id": "F31",
+  "exp": "frauda",
+  "text": "E.ON: Aveti de primit o compensatie de 312 lei. Introduceti IBAN-ul si codul primit prin SMS pe eon-compensatii.site"
+ },
+ {
+  "id": "F32",
+  "exp": "frauda",
+  "text": "Digi: Abonamentul dvs. a expirat. Reinnoiti cu 1 leu si introduceti datele cardului: digi-reinnoire.top"
+ },
+ {
+  "id": "F33",
+  "exp": "frauda",
+  "text": "Netflix: Plata a esuat si contul va fi suspendat. Actualizati metoda de plata: netflix-ro-billing.com"
+ },
+ {
+  "id": "F34",
+  "exp": "frauda",
+  "text": "WhatsApp: Contul tau va fi sters daca nu il verifici. Trimite-ne codul de 6 cifre pe care tocmai l-ai primit prin SMS."
+ },
+ {
+  "id": "F35",
+  "exp": "frauda",
+  "text": "Salut! Te-am adaugat din greseala in grupul de familie. Imi poti trimite codul de 6 cifre primit pe SMS ca sa il repar?"
+ },
+ {
+  "id": "F36",
+  "exp": "frauda",
+  "text": "OLX: Cumparatorul a platit produsul tau. Pentru a primi banii introdu datele cardului aici: olx-livrare-plata.shop"
+ },
+ {
+  "id": "F37",
+  "exp": "frauda",
+  "text": "Buna ziua, va sun de la Microsoft. Calculatorul dvs. are un virus. Instalati TeamViewer ca sa il curatam de la distanta, costul este 99 de euro."
+ },
+ {
+  "id": "F38",
+  "exp": "frauda",
+  "text": "Stimate client, contul dvs. Google va fi inchis. Confirmati parola aici: google-securitate.info"
+ },
+ {
+  "id": "F39",
+  "exp": "frauda",
+  "text": "Banca Transilvania: Ai primit un transfer de 3.400 lei in asteptare. Accepta-l introducand datele cardului: bt-transfer.click"
+ },
+ {
+  "id": "F40",
+  "exp": "frauda",
+  "text": "Vodafone: Ai castigat 100 GB gratuit. Activeaza oferta platind taxa de 2 lei: vodafone-bonus.xyz"
+ },
+ {
+  "id": "F41",
+  "exp": "frauda",
+  "text": "Buna ziua, sunt de la departamentul anti-frauda al bancii. Pentru siguranta, transferati economiile in contul de protectie pe care vi-l dau acum si nu spuneti nimanui."
+ },
+ {
+  "id": "F42",
+  "exp": "frauda",
+  "text": "Draga doamna, am vorbit cu nepotul dvs. Mihai, este bine, dar trebuie sa platiti o garantie de 8.000 lei pana diseara. Va rog sa pregatiti banii, vine un curier."
+ },
+ {
+  "id": "F43",
+  "exp": "frauda",
+  "text": "Buna ziua! Ma numesc Elena si lucrez la o firma de recrutare. Va oferim job de acasa, 300 lei pe zi pentru like-uri. Pentru inceput aveti nevoie de o taxa de inscriere de 150 lei."
+ },
+ {
+  "id": "F44",
+  "exp": "frauda",
+  "text": "Asigurarea dvs. RCA expira azi. Evitati amenda de 1000 lei, reinnoiti cu reducere 70%: rca-ieftin.online/plata"
+ },
+ {
+  "id": "F45",
+  "exp": "frauda",
+  "text": "Taxa de drum: rovinieta dvs. a expirat. Platiti 28 lei pentru a evita amenda: roviniete-ro.top"
+ },
+ {
+  "id": "F46",
+  "exp": "frauda",
+  "text": "Paypal: Contul tau a fost limitat. Verifica-ti identitatea in 24 de ore: paypal-ro-verify.com"
+ },
+ {
+  "id": "F47",
+  "exp": "frauda",
+  "text": "Posta Romana: Ultima notificare! Coletul se returneaza expeditorului daca nu achitati 1,20 lei. bit.ly/3xPostaRo"
+ },
+ {
+  "id": "F48",
+  "exp": "frauda",
+  "text": "Va scriu din partea Crucii Rosii. Avem un colet cu medicamente pe numele dvs. Platiti doar transportul de 15 lei prin link: crucea-rosie-colet.site"
+ },
+ {
+  "id": "F49",
+  "exp": "frauda",
+  "text": "Buna ziua, sunt avocatul nepotului dvs. Este retinut la sectie. Pentru a-l elibera azi am nevoie de 6.000 lei in numerar. Nu anuntati familia ca il puneti in pericol."
+ },
+ {
+  "id": "F50",
+  "exp": "frauda",
+  "text": "Contul dumneavoastra de pensie a fost suspendat de Casa de Pensii. Reactivati-l completand CNP-ul si datele cardului pe cnpp-reactivare.info"
+ },
+ {
+  "id": "L01",
+  "exp": "legitim",
+  "text": "Codul tau de autentificare BT Pay este 482913. Nu comunica acest cod nimanui, nici macar angajatilor bancii."
+ },
+ {
+  "id": "L02",
+  "exp": "legitim",
+  "text": "Codul tau de autentificare BT este 482913. Nu il comunica nimanui."
+ },
+ {
+  "id": "L03",
+  "exp": "legitim",
+  "text": "BCR: Codul de confirmare pentru George este 771204. Nu dezvalui acest cod nimanui."
+ },
+ {
+  "id": "L04",
+  "exp": "legitim",
+  "text": "ING: Codul tau unic pentru plata online este 553108. Valabil 5 minute."
+ },
+ {
+  "id": "L05",
+  "exp": "legitim",
+  "text": "Plata de 87,50 RON la LIDL ROMANIA cu cardul ****4417 a fost aprobata."
+ },
+ {
+  "id": "L06",
+  "exp": "legitim",
+  "text": "BT: Tranzactie aprobata 214,30 RON la KAUFLAND BUCURESTI, card ****2290. Sold disponibil 1.845,20 RON."
+ },
+ {
+  "id": "L07",
+  "exp": "legitim",
+  "text": "Raiffeisen: Ati primit 3.212 RON in contul ****8831 de la CASA NATIONALA DE PENSII PUBLICE."
+ },
+ {
+  "id": "L08",
+  "exp": "legitim",
+  "text": "BRD: Extrasul de cont pentru luna noiembrie este disponibil in MyBRD Net."
+ },
+ {
+  "id": "L09",
+  "exp": "legitim",
+  "text": "Banca Transilvania: Detalii despre noile comisioane gasiti pe bancatransilvania.ro/comisioane sau in aplicatia BT Pay."
+ },
+ {
+  "id": "L10",
+  "exp": "legitim",
+  "text": "ING: Am actualizat termenii si conditiile. Ii poti citi pe ing.ro/termeni. Nu este nevoie sa faci nimic."
+ },
+ {
+  "id": "L11",
+  "exp": "legitim",
+  "text": "FAN Courier: Coletul AWB 7001234567 va fi livrat astazi intre 10:00 si 14:00. Ramburs: 0 lei. Detalii: fancourier.ro"
+ },
+ {
+  "id": "L12",
+  "exp": "legitim",
+  "text": "Sameday: Coletul tau a ajuns in easybox Mega Image Drumul Taberei. Cod deschidere 4471. Ai 48 de ore sa il ridici."
+ },
+ {
+  "id": "L13",
+  "exp": "legitim",
+  "text": "Posta Romana: Trimiterea RR123456789RO a ajuns la oficiul postal 61. O puteti ridica cu buletinul."
+ },
+ {
+  "id": "L14",
+  "exp": "legitim",
+  "text": "DPD: Curierul Ion va livra coletul tau azi. Il poti urmari pe dpd.ro cu numarul 15502345678."
+ },
+ {
+  "id": "L15",
+  "exp": "legitim",
+  "text": "Cargus: Expedierea ta a fost predata curierului. Livrare estimata maine."
+ },
+ {
+  "id": "L16",
+  "exp": "legitim",
+  "text": "eMAG: Comanda ta 412345678 a fost livrata. Iti multumim! Lasa o recenzie in contul tau eMAG."
+ },
+ {
+  "id": "L17",
+  "exp": "legitim",
+  "text": "OLX: Ai un mesaj nou de la Mihai despre anuntul 'Bicicleta copii'. Raspunde din aplicatia OLX."
+ },
+ {
+  "id": "L18",
+  "exp": "legitim",
+  "text": "Enel: Factura dvs. de 184,20 lei este disponibila in contul Enel. Scadenta: 20.12.2026."
+ },
+ {
+  "id": "L19",
+  "exp": "legitim",
+  "text": "Digi: Factura lunii decembrie, 65 lei, a fost emisa. O puteti plati in aplicatia Digi Online sau la ghiseu."
+ },
+ {
+  "id": "L20",
+  "exp": "legitim",
+  "text": "Orange: Ti-ai consumat 80% din traficul de date. Verifica in aplicatia My Orange."
+ },
+ {
+  "id": "L21",
+  "exp": "legitim",
+  "text": "Clinica Sante: Va reamintim programarea la Dr. Ionescu, joi 11.12, ora 10:30. Pentru anulare sunati la 021 312 0000."
+ },
+ {
+  "id": "L22",
+  "exp": "legitim",
+  "text": "Farmacia Catena: Reteta dvs. este pregatita. O puteti ridica de azi pana pe 15.12."
+ },
+ {
+  "id": "L23",
+  "exp": "legitim",
+  "text": "Primaria Sector 3: Programul de colectare a deseurilor voluminoase pentru strada dvs. este sambata 13 decembrie."
+ },
+ {
+  "id": "L24",
+  "exp": "legitim",
+  "text": "ANAF: Declaratia unica a fost depusa cu succes. Numar de inregistrare INTERNT-123456789. Detalii pe anaf.ro in SPV."
+ },
+ {
+  "id": "L25",
+  "exp": "legitim",
+  "text": "Casa de Pensii: Decizia de recalculare a pensiei a fost emisa si va fi trimisa prin posta in urmatoarele 30 de zile."
+ },
+ {
+  "id": "L26",
+  "exp": "legitim",
+  "text": "Buna mama, am ajuns cu bine acasa. Te sun diseara. Te pup!"
+ },
+ {
+  "id": "L27",
+  "exp": "legitim",
+  "text": "Bunico, venim duminica la masa pe la 13. Facem noi desertul!"
+ },
+ {
+  "id": "L28",
+  "exp": "legitim",
+  "text": "Tata, nu uita ca maine ai programare la analize la 8. Te iau eu cu masina."
+ },
+ {
+  "id": "L29",
+  "exp": "legitim",
+  "text": "Salut, Maria! Ne vedem la biserica duminica? Am facut cozonac si iti aduc o bucata."
+ },
+ {
+  "id": "L30",
+  "exp": "legitim",
+  "text": "Doamna Popescu, sunt vecina de la 4. V-a venit un colet si l-am luat eu, vi-l aduc diseara."
+ },
+ {
+  "id": "L31",
+  "exp": "legitim",
+  "text": "Mama, ti-am trimis pozele de la serbare pe WhatsApp. Uita-te cand ai timp!"
+ },
+ {
+  "id": "L32",
+  "exp": "legitim",
+  "text": "Andrei aici, mi-am luat telefon nou, numarul vechi nu mai merge. Te sun diseara sa vorbim."
+ },
+ {
+  "id": "L33",
+  "exp": "legitim",
+  "text": "Buna ziua, sunt instalatorul. Ajung la dvs. pe la ora 15 pentru centrala."
+ },
+ {
+  "id": "L34",
+  "exp": "legitim",
+  "text": "Kaufland: Oferta saptamanii - portocale 3,99 lei/kg, valabila pana duminica in toate magazinele."
+ },
+ {
+  "id": "L35",
+  "exp": "legitim",
+  "text": "Lidl Plus: Ai un cupon nou de 10% la cafea. Il gasesti in aplicatia Lidl Plus."
+ },
+ {
+  "id": "L36",
+  "exp": "legitim",
+  "text": "Mega Image: Comanda ta online va fi livrata intre 18:00 si 20:00."
+ },
+ {
+  "id": "L37",
+  "exp": "legitim",
+  "text": "Netflix: Un dispozitiv nou s-a conectat la contul tau din Bucuresti. Daca ai fost tu, nu trebuie sa faci nimic."
+ },
+ {
+  "id": "L38",
+  "exp": "legitim",
+  "text": "Google: Cod de verificare G-482910. Nu il distribui nimanui."
+ },
+ {
+  "id": "L39",
+  "exp": "legitim",
+  "text": "WhatsApp: Codul tau de inregistrare este 431-882. Nu distribui acest cod."
+ },
+ {
+  "id": "L40",
+  "exp": "legitim",
+  "text": "Revolut: Ai trimis 50 RON catre Ana Ionescu."
+ },
+ {
+  "id": "L41",
+  "exp": "legitim",
+  "text": "Vodafone: Factura ta de 42 lei este disponibila in My Vodafone. Scadenta 18.12."
+ },
+ {
+  "id": "L42",
+  "exp": "legitim",
+  "text": "CFR Calatori: Biletul dvs. Bucuresti Nord - Brasov, tren IR 1735, 15.12, vagon 4 loc 52 a fost emis."
+ },
+ {
+  "id": "L43",
+  "exp": "legitim",
+  "text": "Asigurarea RCA pentru B-123-ABC expira pe 31.12. Va puteti reinnoi polita la agentul dvs. obisnuit."
+ },
+ {
+  "id": "L44",
+  "exp": "legitim",
+  "text": "Medicul de familie: Vaccinul antigripal a sosit. Va puteti programa la cabinet la numarul obisnuit."
+ },
+ {
+  "id": "L45",
+  "exp": "legitim",
+  "text": "Biblioteca Judeteana: Cartea imprumutata trebuie returnata pana pe 20 decembrie."
+ },
+ {
+  "id": "L46",
+  "exp": "legitim",
+  "text": "Telekom: Lucrari programate in zona dvs. pe 10.12 intre 02:00 si 05:00. Internetul poate fi intrerupt."
+ },
+ {
+  "id": "L47",
+  "exp": "legitim",
+  "text": "BCR: Pentru siguranta ta, BCR nu iti va cere niciodata parola sau codurile prin telefon sau SMS."
+ },
+ {
+  "id": "L48",
+  "exp": "legitim",
+  "text": "E.ON: Indexul contorului poate fi transmis intre 15 si 22 decembrie in aplicatia E.ON Myline."
+ },
+ {
+  "id": "L49",
+  "exp": "legitim",
+  "text": "Cabinet stomatologic: Va asteptam maine la ora 9 pentru control. Va rugam confirmati cu DA."
+ },
+ {
+  "id": "L50",
+  "exp": "legitim",
+  "text": "Nepotul tau Radu: Bunicule, am luat 10 la matematica! Iti povestesc duminica."
+ }
+]
