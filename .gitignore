@@ -1,5 +1,4 @@
-.env
-.env.*
+.env*
 .vercel
 node_modules
 *.log
@@ -7,3 +6,7 @@ android-reference/.gradle
 android-reference/build
 android-reference/app/build
 android-reference/local.properties
+*.keystore
+*.jks
+**/build/
+**/dist/
